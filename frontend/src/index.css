@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-space {
+    font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  }
+  .font-dm {
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  }
+  .font-opensans {
+    font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  }
+}
+
+/* Ensure Space Grotesk font-family is properly quoted with fallbacks */
+/* Ensure font-family classes are properly quoted with fallbacks */
+.font-\[Space_Grotesk\],
+[class*="font-[Space_Grotesk]"] {
+  font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif !important;
+}
+
+.font-\[DM_Sans\],
+[class*="font-[DM_Sans]"] {
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+}
+
+.font-\[Open_Sans\],
+[class*="font-[Open_Sans]"],
+.font-opensans {
+  font-family: 'Open Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+}

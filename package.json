@@ -1,0 +1,11 @@
+{
+  "name": "fire-and-rescue-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Airport Fire & Rescue Employee Management System",
+  "scripts": {
+    "start": "start-app.bat",
+    "backend": "npm --prefix backend run dev",
+    "frontend": "npm --prefix frontend run dev"
+  }
+}
